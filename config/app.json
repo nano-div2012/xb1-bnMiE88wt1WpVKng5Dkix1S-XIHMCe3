@@ -1,6 +1,16 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "Deluxlys",
+  "packageName": "com.deluxlys.app",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "notification",
+    "camera",
+    "video",
+    "audio",
+    "file_manager",
+    "bluetooth",
+    "vibrate",
+    "wifi_state",
+    "wake_lock"
+  ]
 }
